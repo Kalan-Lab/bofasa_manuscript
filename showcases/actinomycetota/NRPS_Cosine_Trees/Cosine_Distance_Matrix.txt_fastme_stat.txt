@@ -22,4 +22,4 @@ Settings for this run:
 
 -------------------------------------------------------------------------------
 Dataset 1
-	Tree length is 168.61037119	Explained variance : 0.77697042
+	Tree length is 168.39487262	Explained variance : 0.79198001

@@ -1,0 +1,12 @@
+OG020557	PHGDOLFD_03435	CP001814.1.region008	NRP-metallophore|NRPS	Streptosporangiales
+OG020557	AJFFMNBA_00040	CP002801.1.region001	NRP-metallophore|NRPS	Mycobacteriales
+OG020557	AELLJLFP_03589	AP022870.1.region013	NRP-metallophore|NRPS	Mycobacteriales
+OG020557	EDJDNCNJ_01731	AP023359.1.region003	NRP-metallophore|NRPS	Mycobacteriales
+OG020557	MIEMMKFP_03248	CP103871.1.region011	NRP-metallophore|NRPS|T2PKS	Streptomycetales
+OG027430	NNHKPLGI_03035	AM420293.1.region015	NAPAA|NRP-metallophore|NRPS|betalactone	Mycobacteriales
+OG027430	KJLJKCPJ_03413	CP022753.1.region014	NRP-metallophore|NRPS|NRPS-like|T1PKS	Streptosporangiales
+OG027430	HFFEINAF_04989	CP023445.1.region025	NRP-metallophore|NRPS	Mycobacteriales
+OG027430	BDNPIODH_01004	CP028158.1.region006	NRP-metallophore|NRPS|ladderane	Mycobacteriales
+OG027430	KOHMPLKI_04140	AP023360.1.region010	NRPS	Mycobacteriales
+OG027430	ELIHALEN_03785	CP076538.1.region020	NRP-metallophore|NRPS	Mycobacteriales
+OG027430	KCDDEKNF_03061	CP031087.1.region020	NRPS	Mycobacteriales

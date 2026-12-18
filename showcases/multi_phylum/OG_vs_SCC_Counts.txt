@@ -6,6 +6,6 @@ PIRATE	1	26347	37
 PIRATE	2	420848	136
 SonicParanoid	1	362007	161
 SonicParanoid	2	360508	158
-bofasa	1	49480	172
-bofasa	2	48053	184
+bofasa	1	49205	172
+bofasa	2	48075	191
 KOfam	1	85540	74

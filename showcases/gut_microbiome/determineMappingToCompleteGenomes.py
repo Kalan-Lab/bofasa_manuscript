@@ -13,7 +13,7 @@ scaff_map_dir = os.path.abspath(sys.argv[2])+  '/'
 map_dir = os.path.abspath(sys.argv[3]) + '/'
 
 comp_bed_dir = comp_prep_dir + 'Genome_Processing/BEDs/'
-gaps_bed_dir = gaps_prep_dir + '/Genome_Processing/BEDs/'
+gaps_bed_dir = gaps_prep_dir + 'Genome_Processing/BEDs/'
 
 for f in os.listdir(comp_bed_dir):
     g = f.split('.bed')[0]

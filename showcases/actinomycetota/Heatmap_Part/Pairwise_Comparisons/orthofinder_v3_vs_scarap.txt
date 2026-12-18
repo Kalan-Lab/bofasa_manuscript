@@ -1,2 +1,0 @@
-Method_A	Method_B	Jaccard_Index	Method_A_Unique	Method_B_Unique	Intersection	Union
-Method A	Method B	0.31653586273035783	4282471	11301488	7217470	22801429

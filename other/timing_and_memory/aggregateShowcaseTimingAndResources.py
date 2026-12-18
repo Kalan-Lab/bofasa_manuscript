@@ -4,6 +4,7 @@ import sys
 showcase_dir = '../../showcases/'
 for i, sc in enumerate(os.listdir(showcase_dir)):
     trf = showcase_dir + sc + '/Timing_and_Resources.txt'
+    if not os.path.isfile(trf): continue
     with open(trf) as otf:
         for j, line in enumerate(otf):
             line = line.strip()

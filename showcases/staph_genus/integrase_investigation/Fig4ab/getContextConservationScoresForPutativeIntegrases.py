@@ -28,7 +28,7 @@ with open(int_og_file) as oiof:
 16      Contexts
 """
 
-sa_file = '../Bofasa_Run_Emg_RS1000_Results/Surrounding_Context_Information/OrthoGroup_Contexts.tsv'
+sa_file = 'Bofasa_Run_Emg_RS1000_Results/Surrounding_Context_Information/OrthoGroup_Contexts.tsv'
 
 print('og\tnum_prots\tcontext_conservation_score\tphage_context')
 with open(sa_file) as osf:

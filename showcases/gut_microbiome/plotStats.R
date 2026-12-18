@@ -5,7 +5,7 @@ dat <- read.table("Method_Stats.txt", header=T, sep='\t')
 
 
 colors <- c('#A03B44', '#F1B16E', '#F1B16E', '#4B86B8', '#5E4FA2', '#D36D49', '#A1C496')
-names(colors) <- c('bofasa', 'orthofinder_v2', 'orthofinder_v3', 'pirate', 'scarap', 'sonicparanoid')
+names(colors) <- c('bofasa_us_rs1000', 'orthofinder_v2', 'orthofinder_v3', 'pirate', 'scarap', 'sonicparanoid')
 
 shapes <- c(1, 2, 19, 17)
 names(shapes) <- c('open_circle', 'open_triangle', 'fill_circle', 'fill_triangle')

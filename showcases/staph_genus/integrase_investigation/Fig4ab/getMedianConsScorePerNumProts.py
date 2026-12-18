@@ -4,8 +4,7 @@ from collections import defaultdict
 import statistics
 import numpy
 
-prot_ranges_of_interest = [1, 10, 118, 12, 16, 17, 2, 3, 4, 5, 57, 59]
-
+prot_ranges_of_interest = [29, 39, 50, 52, 21, 51, 55, 56, 37, 54, 27, 43, 53, 57, 23, 24, 26, 38, 25, 22, 18, 20, 19, 17, 13, 14, 15, 16, 60, 12, 10, 11, 9, 58, 7, 8, 6, 5, 4, 3, 59, 2, 1]
 """
 0       OG
 1       Median OG length (bp)
@@ -28,13 +27,14 @@ prot_ranges_of_interest = [1, 10, 118, 12, 16, 17, 2, 3, 4, 5, 57, 59]
 
 print('\t'.join(['num_prots', 'median', 'per10', 'per90']))
 prot_num_ccs = defaultdict(list)
-with open('../Bofasa_Run_Emg_RS1000_Results/Surrounding_Context_Information/OrthoGroup_Contexts.tsv') as of:
+with open('Bofasa_Run_Emg_RS1000_Results/Surrounding_Context_Information/OrthoGroup_Contexts.tsv') as of:
     for i, line in enumerate(of):
         if i == 0: continue
         line = line.strip()
         ls = line.split('\t')
         prots = int(ls[4])
         #if prots in prot_ranges_of_interest:
+        if ls[6] == 'NA': continue
         ccs = float(ls[6])
         prot_num_ccs[prots].append(ccs)
 

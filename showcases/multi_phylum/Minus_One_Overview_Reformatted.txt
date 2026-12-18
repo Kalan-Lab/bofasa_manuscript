@@ -13,7 +13,7 @@ ord	method	category	value
 4	SonicParanoid	minus_one	6960
 3	SonicParanoid - sensitive	full	50545
 3	SonicParanoid - sensitive	minus_one	10779
-7	bofasa	full	2483
-7	bofasa	minus_one	2432
-8	bofasa - rs1000	full	3725
-8	bofasa - rs1000	minus_one	3092
+7	bofasa	full	5513
+7	bofasa	minus_one	2424
+8	bofasa - rs1000	full	3073
+8	bofasa - rs1000	minus_one	2461

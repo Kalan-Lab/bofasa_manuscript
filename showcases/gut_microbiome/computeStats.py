@@ -8,7 +8,7 @@ with open('Plotting_Input.txt') as opif:
         if i == 0: continue
         line = line.strip('\n')
         ls = line.split('\t')
-        if ls[0] == 'supergappy':
+        if ls[0] == 'gappy':
             method = ls[1]
             cat = ls[2]
             method_cat[method][cat] = int(ls[3])
@@ -29,4 +29,4 @@ for method in method_cat:
     inter = method_cat[method]['Intersection']
 
     inter_prop = inter/og_pairs[method]
-    print('supergappy\t' + method + '\t' + str(inter_prop) + '\t' + str(gapp))
+    print('gappy\t' + method + '\t' + str(inter_prop) + '\t' + str(gapp))

@@ -3,7 +3,7 @@ import sys
 from collections import defaultdict
 from Bio import SeqIO
 
-scc_align_dir = 'CG_Alignments_Filtered_for_High_Ambiguous_Sites/'
+scc_align_dir = 'FAMSA2_CG_Alignments_Trimal/' # 'CG_Alignments_Filtered_for_High_Ambiguous_Sites/'
 print('method\talignment_length\tgap_proportion')
 for m in os.listdir(scc_align_dir):
     mdir = scc_align_dir + m + '/'

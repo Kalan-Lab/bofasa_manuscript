@@ -3,7 +3,7 @@ import sys
 from collections import defaultdict
 
 slclust_dir = 'Slclust_OG_Listings/'
-dom_dir = 'Domain_and_Interdomain_Coordinates/' # directory within bofasa prep results
+dom_dir = 'Bofasa_Prep_Results/Domain_and_Interdomain_Coordinates/' # directory within bofasa prep results
 
 protein_doms = defaultdict(set)
 for f in os.listdir(dom_dir):

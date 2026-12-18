@@ -1,0 +1,178 @@
+2026-11-22 04:13:32,391 - bofasa - INFO - Starting bofasa analysis
+2026-11-22 04:13:32,392 - bofasa - INFO - Input directory: Bofasa_Prep_Prokka/
+2026-11-22 04:13:32,392 - bofasa - INFO - Output directory: Bofasa_Results/
+2026-11-22 04:13:32,392 - bofasa - INFO - Threads: 20
+2026-11-22 04:13:32,392 - bofasa - INFO - Memory limit requested: none
+2026-11-22 04:13:32,392 - bofasa - INFO - Saving parameters for future records.
+2026-11-22 04:13:32,392 - bofasa - INFO - Done saving parameters!
+2026-11-22 04:13:32,392 - bofasa - INFO - Multiple sequence aligner: famsa
+2026-11-22 04:13:32,393 - bofasa - INFO - geNomad was not run ...
+2026-11-22 04:13:32,393 - bofasa - INFO - 
+--------------------
+Step 1
+--------------------
+Running OrthoFinder on bacterial genomes (MGEs will be processed separately if bofasa prep was run with the -emg flag).
+2026-11-22 04:13:32,403 - bofasa - INFO - Running OrthoFinder on 9 bacterial genomes (0 MGEs will be integrated separately)
+
+OrthoFinder version 2.5.5 Copyright (C) 2014 David Emms
+
+2026-11-22 04:13:32 : Starting OrthoFinder 2.5.5
+20 thread(s) for highly parallel tasks (BLAST searches etc.)
+2 thread(s) for OrthoFinder algorithm
+
+Checking required programs are installed
+----------------------------------------
+Test can run "mcl -h" - ok
+
+Dividing up work for BLAST for parallel processing
+--------------------------------------------------
+2026-11-22 04:13:33 : Creating diamond database 1 of 9
+2026-11-22 04:13:33 : Creating diamond database 2 of 9
+2026-11-22 04:13:33 : Creating diamond database 3 of 9
+2026-11-22 04:13:33 : Creating diamond database 4 of 9
+2026-11-22 04:13:33 : Creating diamond database 5 of 9
+2026-11-22 04:13:34 : Creating diamond database 6 of 9
+2026-11-22 04:13:34 : Creating diamond database 7 of 9
+2026-11-22 04:13:34 : Creating diamond database 8 of 9
+2026-11-22 04:13:34 : Creating diamond database 9 of 9
+
+Running diamond all-versus-all
+------------------------------
+Using 20 thread(s)
+2026-11-22 04:13:34 : This may take some time....
+2026-11-22 04:13:34 : Done 0 of 81
+2026-11-22 04:13:43 : Done 10 of 81
+2026-11-22 04:13:49 : Done 20 of 81
+2026-11-22 04:13:51 : Done 30 of 81
+2026-11-22 04:13:56 : Done 40 of 81
+2026-11-22 04:14:01 : Done 50 of 81
+2026-11-22 04:14:02 : Done 60 of 81
+2026-11-22 04:14:13 : Done all-versus-all sequence search
+
+Running OrthoFinder algorithm
+-----------------------------
+2026-11-22 04:14:13 : Initial processing of each species
+2026-11-22 04:14:15 : Initial processing of species 1 complete
+2026-11-22 04:14:16 : Initial processing of species 0 complete
+2026-11-22 04:14:18 : Initial processing of species 2 complete
+2026-11-22 04:14:18 : Initial processing of species 3 complete
+2026-11-22 04:14:21 : Initial processing of species 5 complete
+2026-11-22 04:14:22 : Initial processing of species 6 complete
+2026-11-22 04:14:23 : Initial processing of species 4 complete
+2026-11-22 04:14:24 : Initial processing of species 7 complete
+2026-11-22 04:14:28 : Initial processing of species 8 complete
+2026-11-22 04:14:32 : Connected putative homologues
+2026-11-22 04:14:33 : Written final scores for species 2 to graph file
+2026-11-22 04:14:33 : Written final scores for species 0 to graph file
+2026-11-22 04:14:34 : Written final scores for species 3 to graph file
+2026-11-22 04:14:34 : Written final scores for species 1 to graph file
+2026-11-22 04:14:35 : Written final scores for species 6 to graph file
+2026-11-22 04:14:36 : Written final scores for species 7 to graph file
+2026-11-22 04:14:37 : Written final scores for species 4 to graph file
+2026-11-22 04:14:38 : Written final scores for species 5 to graph file
+2026-11-22 04:14:39 : Written final scores for species 8 to graph file
+2026-11-22 04:15:06 : Ran MCL
+
+Writing orthogroups to file
+---------------------------
+OrthoFinder assigned 55179 genes (58.8% of total) to 9856 orthogroups. Fifty percent of all genes were in orthogroups with 2 or more genes (G50 was 2) and were contained in the largest 5746 orthogroups (O50 was 5746). There were 594 orthogroups with all species present and 267 of these consisted entirely of single-copy genes.
+
+2026-11-22 04:15:12 : Done orthogroups
+
+Results:
+    Bofasa_Results/OrthoFinder_Results/Results_Nov22/
+
+CITATION:
+ When publishing work that uses OrthoFinder please cite:
+ Emms D.M. & Kelly S. (2019), Genome Biology 20:238
+
+ If you use the species tree in your work then please also cite:
+ Emms D.M. & Kelly S. (2017), MBE 34(12): 3267-3278
+ Emms D.M. & Kelly S. (2018), bioRxiv https://doi.org/10.1101/267914
+2026-11-22 04:15:13,104 - bofasa - INFO - Successfully ran: orthofinder -f Bofasa_Results/OrthoFinder_Input_Bacterial_Genomes/ -o Bofasa_Results/OrthoFinder_Results/ -t 20 -og -I 1.2
+2026-11-22 04:15:13,105 - bofasa - INFO - 
+--------------------
+Step 1b
+--------------------
+Integrating MGE (phage/plasmid) proteins into ortholog groups.
+2026-11-22 04:15:13,105 - bofasa - INFO - No MGE proteins found or were requested to be extracted via the -emg flag in bofasa prep
+2026-11-22 04:15:13,105 - bofasa - INFO - 
+--------------------
+Step 2
+--------------------
+Determine refined domain-resolution ortholog groups.
+Running multiple-sequence alignments using FAMSA.
+2026-11-22 04:15:20,878 - bofasa - INFO - Running multiple-sequence alignments using FAMSA.
+2026-11-22 04:15:22,351 - bofasa - INFO - Prepared 8 heavy jobs and 48584 light jobs for alignment
+Checking OrthoFinder setup...
+✓ OrthoFinder is properly set up
+Creating heavy domain alignments ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:13
+2026-11-22 04:15:35,776 - bofasa - INFO - Heavy domain alignments completed: 8 successful, 0 failed
+Creating light domain alignments ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:20
+2026-11-22 04:15:56,658 - bofasa - INFO - Light domain alignments completed: 48584 successful, 0 failed
+Running alignment trimming using trimal.
+2026-11-22 04:15:57,073 - bofasa - INFO - Running alignment trimming using trimal.
+2026-11-22 04:15:57,073 - bofasa - INFO - Running 9856 TrimAl commands with 20 processes
+Running TrimAl ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:03
+2026-11-22 04:16:00,764 - bofasa - INFO - TrimAl summary: 9856 successful, 0 failed out of 9856 total commands
+2026-11-22 04:16:01,557 - bofasa - INFO - Running phylogeny constructions using FastTree 2.
+2026-11-22 04:16:01,558 - bofasa - INFO - Running 9856 FastTree commands
+Running FastTree ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:26
+2026-11-22 04:16:28,057 - bofasa - INFO - FastTree summary: 9856 successful, 0 failed out of 9856 total commands
+Using phylogenetics to split coarse domain resolution ortholog groups.
+2026-11-22 04:16:28,058 - bofasa - INFO - Using phylogenetics to split coarse domain resolution ortholog groups.
+2026-11-22 04:16:28,903 - bofasa - INFO - Splitting 9856 coarse DOG trees (9856 rooting jobs) with 20 processes
+Domain OG splits ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:02
+2026-11-22 04:16:31,620 - bofasa - INFO - Phylogenetic resolution of orthogroups completed successfully
+2026-11-22 04:16:31,652 - bofasa - INFO - 
+--------------------
+Step 3
+--------------------
+Determine protein-resolution ortholog groups.
+2026-11-22 04:16:32,335 - bofasa - INFO - 71817 unique protein pairs sharing DOGs to compare (36735 repeated pairs skipped)
+Protein comparisons ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+2026-11-22 04:16:37,792 - bofasa - INFO - Successfully ran: mcl Bofasa_Results/Protein_Clustering/Protein_Pairs_Based_on_DOGs.txt --abc -I 1.2 -o Bofasa_Results/Protein_Clustering/Protein_Clusters_Based_on_DOGs.txt -te 20
+Large OG splits ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   0% -:--:--
+Regular OG splits ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+2026-11-22 04:16:38,839 - bofasa - INFO - 
+--------------------
+Step 4
+--------------------
+Assessing neighborhoods for each ortholog group.
+Extracting gene contexts ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+2026-11-22 04:16:41,874 - bofasa - INFO - Ortholog group contexts determined successfully
+2026-11-22 04:16:41,935 - bofasa - INFO - 
+--------------------
+Step 5
+--------------------
+Creating final consolidated report.
+2026-11-22 04:16:45,950 - bofasa - INFO - Final Excel report created successfully
+2026-11-22 04:16:45,951 - bofasa - INFO - 
+--------------------
+Step 6
+--------------------
+Creating final summary visualization of conservation vs. neighborhood syntenic conservation.
+2026-11-22 04:16:46,222 - bofasa - INFO - bofasa analysis completed successfully
+	Command being timed: "bofasa run -i Bofasa_Prep_Prokka/ -o Bofasa_Results/ -c 20"
+	User time (seconds): 1541.86
+	System time (seconds): 182.17
+	Percent of CPU this job got: 878%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:16.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1387760
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3005
+	Minor (reclaiming a frame) page faults: 16609778
+	Voluntary context switches: 1083568
+	Involuntary context switches: 62062
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 1707112
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

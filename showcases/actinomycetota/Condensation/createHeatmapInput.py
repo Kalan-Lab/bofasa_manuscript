@@ -3,7 +3,7 @@ import sys
 from collections import defaultdict
 
 species_order = []
-with open('../Full_Species_Tree_Order.txt') as ostof:
+with open('../Species_Tree/Full_Species_Tree_Order.txt') as ostof:
     for line in ostof:
         line = line.strip()
         species_order.append(line)
@@ -31,7 +31,7 @@ outf_dog_prop = open('dog_track.txt', 'w')
 outf_heatmap.write('\t'.join(['dog', 'dog_order', 'species', 'species_order', 'count']) + '\n')
 outf_dog_prop.write('\t'.join(['dog', 'color', 'dog_order', 'condensation_proportion', 'nrps_proportion', 'total_count']) + '\n')
 
-with open('../Domain_Ortholog_Groups.tsv') as odf:
+with open('Domain_Ortholog_Groups.tsv') as odf:
     for i, line in enumerate(odf):
         line = line.strip('\n')
         ls = line.split('\t')

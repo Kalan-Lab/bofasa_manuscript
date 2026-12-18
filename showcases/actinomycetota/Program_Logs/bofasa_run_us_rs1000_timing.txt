@@ -1,0 +1,328 @@
+2026-11-22 03:14:01,564 - bofasa - INFO - Starting bofasa analysis
+2026-11-22 03:14:01,564 - bofasa - INFO - Input directory: Bofasa_Prep_Prokka/
+2026-11-22 03:14:01,564 - bofasa - INFO - Output directory: Bofasa_US_RS1000_Results/
+2026-11-22 03:14:01,564 - bofasa - INFO - Threads: 20
+2026-11-22 03:14:01,564 - bofasa - INFO - Memory limit requested: none
+2026-11-22 03:14:01,564 - bofasa - INFO - Saving parameters for future records.
+2026-11-22 03:14:01,564 - bofasa - INFO - Done saving parameters!
+2026-11-22 03:14:01,564 - bofasa - INFO - Multiple sequence aligner: famsa
+2026-11-22 03:14:01,564 - bofasa - INFO - geNomad was successfully run on input genomes and will be used downstream ...
+2026-11-22 03:14:01,565 - bofasa - INFO - 
+--------------------
+Step 1
+--------------------
+Running OrthoFinder on bacterial genomes (MGEs will be processed separately if bofasa prep was run with the -emg flag).
+2026-11-22 03:14:01,646 - bofasa - INFO - Running OrthoFinder on 56 bacterial genomes (0 MGEs will be integrated separately)
+
+OrthoFinder version 2.5.5 Copyright (C) 2014 David Emms
+
+2026-11-22 03:14:02 : Starting OrthoFinder 2.5.5
+20 thread(s) for highly parallel tasks (BLAST searches etc.)
+2 thread(s) for OrthoFinder algorithm
+
+Checking required programs are installed
+----------------------------------------
+Test can run "mcl -h" - ok
+
+Dividing up work for BLAST for parallel processing
+--------------------------------------------------
+2026-11-22 03:14:04 : Creating diamond_ultra_sens database 1 of 56
+2026-11-22 03:14:05 : Creating diamond_ultra_sens database 2 of 56
+2026-11-22 03:14:05 : Creating diamond_ultra_sens database 3 of 56
+2026-11-22 03:14:05 : Creating diamond_ultra_sens database 4 of 56
+2026-11-22 03:14:05 : Creating diamond_ultra_sens database 5 of 56
+2026-11-22 03:14:05 : Creating diamond_ultra_sens database 6 of 56
+2026-11-22 03:14:05 : Creating diamond_ultra_sens database 7 of 56
+2026-11-22 03:14:05 : Creating diamond_ultra_sens database 8 of 56
+2026-11-22 03:14:05 : Creating diamond_ultra_sens database 9 of 56
+2026-11-22 03:14:06 : Creating diamond_ultra_sens database 10 of 56
+2026-11-22 03:14:06 : Creating diamond_ultra_sens database 11 of 56
+2026-11-22 03:14:06 : Creating diamond_ultra_sens database 12 of 56
+2026-11-22 03:14:06 : Creating diamond_ultra_sens database 13 of 56
+2026-11-22 03:14:06 : Creating diamond_ultra_sens database 14 of 56
+2026-11-22 03:14:06 : Creating diamond_ultra_sens database 15 of 56
+2026-11-22 03:14:06 : Creating diamond_ultra_sens database 16 of 56
+2026-11-22 03:14:07 : Creating diamond_ultra_sens database 17 of 56
+2026-11-22 03:14:07 : Creating diamond_ultra_sens database 18 of 56
+2026-11-22 03:14:07 : Creating diamond_ultra_sens database 19 of 56
+2026-11-22 03:14:07 : Creating diamond_ultra_sens database 20 of 56
+2026-11-22 03:14:07 : Creating diamond_ultra_sens database 21 of 56
+2026-11-22 03:14:07 : Creating diamond_ultra_sens database 22 of 56
+2026-11-22 03:14:07 : Creating diamond_ultra_sens database 23 of 56
+2026-11-22 03:14:07 : Creating diamond_ultra_sens database 24 of 56
+2026-11-22 03:14:07 : Creating diamond_ultra_sens database 25 of 56
+2026-11-22 03:14:08 : Creating diamond_ultra_sens database 26 of 56
+2026-11-22 03:14:08 : Creating diamond_ultra_sens database 27 of 56
+2026-11-22 03:14:08 : Creating diamond_ultra_sens database 28 of 56
+2026-11-22 03:14:08 : Creating diamond_ultra_sens database 29 of 56
+2026-11-22 03:14:08 : Creating diamond_ultra_sens database 30 of 56
+2026-11-22 03:14:08 : Creating diamond_ultra_sens database 31 of 56
+2026-11-22 03:14:08 : Creating diamond_ultra_sens database 32 of 56
+2026-11-22 03:14:08 : Creating diamond_ultra_sens database 33 of 56
+2026-11-22 03:14:09 : Creating diamond_ultra_sens database 34 of 56
+2026-11-22 03:14:09 : Creating diamond_ultra_sens database 35 of 56
+2026-11-22 03:14:09 : Creating diamond_ultra_sens database 36 of 56
+2026-11-22 03:14:09 : Creating diamond_ultra_sens database 37 of 56
+2026-11-22 03:14:09 : Creating diamond_ultra_sens database 38 of 56
+2026-11-22 03:14:09 : Creating diamond_ultra_sens database 39 of 56
+2026-11-22 03:14:09 : Creating diamond_ultra_sens database 40 of 56
+2026-11-22 03:14:09 : Creating diamond_ultra_sens database 41 of 56
+2026-11-22 03:14:10 : Creating diamond_ultra_sens database 42 of 56
+2026-11-22 03:14:10 : Creating diamond_ultra_sens database 43 of 56
+2026-11-22 03:14:10 : Creating diamond_ultra_sens database 44 of 56
+2026-11-22 03:14:10 : Creating diamond_ultra_sens database 45 of 56
+2026-11-22 03:14:10 : Creating diamond_ultra_sens database 46 of 56
+2026-11-22 03:14:10 : Creating diamond_ultra_sens database 47 of 56
+2026-11-22 03:14:10 : Creating diamond_ultra_sens database 48 of 56
+2026-11-22 03:14:10 : Creating diamond_ultra_sens database 49 of 56
+2026-11-22 03:14:11 : Creating diamond_ultra_sens database 50 of 56
+2026-11-22 03:14:11 : Creating diamond_ultra_sens database 51 of 56
+2026-11-22 03:14:11 : Creating diamond_ultra_sens database 52 of 56
+2026-11-22 03:14:11 : Creating diamond_ultra_sens database 53 of 56
+2026-11-22 03:14:11 : Creating diamond_ultra_sens database 54 of 56
+2026-11-22 03:14:11 : Creating diamond_ultra_sens database 55 of 56
+2026-11-22 03:14:11 : Creating diamond_ultra_sens database 56 of 56
+
+Running diamond_ultra_sens all-versus-all
+-----------------------------------------
+Using 20 thread(s)
+2026-11-22 03:14:11 : This may take some time....
+2026-11-22 03:14:12 : Done 0 of 3136
+2026-11-22 04:05:32 : Done 1000 of 3136
+2026-11-22 04:40:55 : Done 2000 of 3136
+2026-11-22 05:11:35 : Done 3000 of 3136
+2026-11-22 05:16:31 : Done all-versus-all sequence search
+
+Running OrthoFinder algorithm
+-----------------------------
+2026-11-22 05:16:33 : Initial processing of each species
+2026-11-22 05:17:00 : Initial processing of species 0 complete
+2026-11-22 05:17:06 : Initial processing of species 1 complete
+2026-11-22 05:18:03 : Initial processing of species 3 complete
+2026-11-22 05:18:11 : Initial processing of species 2 complete
+2026-11-22 05:18:37 : Initial processing of species 4 complete
+2026-11-22 05:18:55 : Initial processing of species 5 complete
+2026-11-22 05:19:40 : Initial processing of species 7 complete
+2026-11-22 05:19:49 : Initial processing of species 6 complete
+2026-11-22 05:20:12 : Initial processing of species 8 complete
+2026-11-22 05:20:45 : Initial processing of species 9 complete
+2026-11-22 05:20:52 : Initial processing of species 10 complete
+2026-11-22 05:21:20 : Initial processing of species 12 complete
+2026-11-22 05:21:39 : Initial processing of species 11 complete
+2026-11-22 05:22:10 : Initial processing of species 13 complete
+2026-11-22 05:22:11 : Initial processing of species 14 complete
+2026-11-22 05:22:59 : Initial processing of species 16 complete
+2026-11-22 05:23:18 : Initial processing of species 15 complete
+2026-11-22 05:23:31 : Initial processing of species 17 complete
+2026-11-22 05:23:57 : Initial processing of species 18 complete
+2026-11-22 05:24:50 : Initial processing of species 19 complete
+2026-11-22 05:25:03 : Initial processing of species 20 complete
+2026-11-22 05:25:30 : Initial processing of species 21 complete
+2026-11-22 05:25:45 : Initial processing of species 22 complete
+2026-11-22 05:26:16 : Initial processing of species 23 complete
+2026-11-22 05:26:19 : Initial processing of species 24 complete
+2026-11-22 05:26:44 : Initial processing of species 25 complete
+2026-11-22 05:26:59 : Initial processing of species 26 complete
+2026-11-22 05:27:37 : Initial processing of species 27 complete
+2026-11-22 05:27:49 : Initial processing of species 28 complete
+2026-11-22 05:28:20 : Initial processing of species 29 complete
+2026-11-22 05:28:21 : Initial processing of species 30 complete
+2026-11-22 05:28:53 : Initial processing of species 32 complete
+2026-11-22 05:29:07 : Initial processing of species 31 complete
+2026-11-22 05:29:24 : Initial processing of species 33 complete
+2026-11-22 05:29:40 : Initial processing of species 34 complete
+2026-11-22 05:30:14 : Initial processing of species 36 complete
+2026-11-22 05:30:26 : Initial processing of species 35 complete
+2026-11-22 05:30:57 : Initial processing of species 38 complete
+2026-11-22 05:31:00 : Initial processing of species 37 complete
+2026-11-22 05:31:30 : Initial processing of species 39 complete
+2026-11-22 05:31:52 : Initial processing of species 40 complete
+2026-11-22 05:32:13 : Initial processing of species 41 complete
+2026-11-22 05:32:42 : Initial processing of species 42 complete
+2026-11-22 05:32:48 : Initial processing of species 43 complete
+2026-11-22 05:33:33 : Initial processing of species 44 complete
+2026-11-22 05:33:42 : Initial processing of species 45 complete
+2026-11-22 05:34:31 : Initial processing of species 47 complete
+2026-11-22 05:34:35 : Initial processing of species 46 complete
+2026-11-22 05:35:04 : Initial processing of species 49 complete
+2026-11-22 05:35:06 : Initial processing of species 48 complete
+2026-11-22 05:35:43 : Initial processing of species 50 complete
+2026-11-22 05:35:50 : Initial processing of species 51 complete
+2026-11-22 05:36:32 : Initial processing of species 52 complete
+2026-11-22 05:36:38 : Initial processing of species 53 complete
+2026-11-22 05:37:12 : Initial processing of species 54 complete
+2026-11-22 05:37:40 : Initial processing of species 55 complete
+2026-11-22 05:39:45 : Connected putative homologues
+2026-11-22 05:39:56 : Written final scores for species 0 to graph file
+2026-11-22 05:39:59 : Written final scores for species 7 to graph file
+2026-11-22 05:40:07 : Written final scores for species 1 to graph file
+2026-11-22 05:40:10 : Written final scores for species 8 to graph file
+2026-11-22 05:40:28 : Written final scores for species 9 to graph file
+2026-11-22 05:40:29 : Written final scores for species 2 to graph file
+2026-11-22 05:40:41 : Written final scores for species 10 to graph file
+2026-11-22 05:40:45 : Written final scores for species 3 to graph file
+2026-11-22 05:40:57 : Written final scores for species 4 to graph file
+2026-11-22 05:40:59 : Written final scores for species 11 to graph file
+2026-11-22 05:41:10 : Written final scores for species 12 to graph file
+2026-11-22 05:41:12 : Written final scores for species 5 to graph file
+2026-11-22 05:41:27 : Written final scores for species 13 to graph file
+2026-11-22 05:41:34 : Written final scores for species 6 to graph file
+2026-11-22 05:41:39 : Written final scores for species 14 to graph file
+2026-11-22 05:41:47 : Written final scores for species 21 to graph file
+2026-11-22 05:42:00 : Written final scores for species 15 to graph file
+2026-11-22 05:42:02 : Written final scores for species 22 to graph file
+2026-11-22 05:42:16 : Written final scores for species 16 to graph file
+2026-11-22 05:42:17 : Written final scores for species 23 to graph file
+2026-11-22 05:42:29 : Written final scores for species 17 to graph file
+2026-11-22 05:42:30 : Written final scores for species 24 to graph file
+2026-11-22 05:42:41 : Written final scores for species 25 to graph file
+2026-11-22 05:42:43 : Written final scores for species 18 to graph file
+2026-11-22 05:42:56 : Written final scores for species 26 to graph file
+2026-11-22 05:43:10 : Written final scores for species 19 to graph file
+2026-11-22 05:43:13 : Written final scores for species 27 to graph file
+2026-11-22 05:43:32 : Written final scores for species 28 to graph file
+2026-11-22 05:43:33 : Written final scores for species 20 to graph file
+2026-11-22 05:43:47 : Written final scores for species 29 to graph file
+2026-11-22 05:43:54 : Written final scores for species 35 to graph file
+2026-11-22 05:44:00 : Written final scores for species 30 to graph file
+2026-11-22 05:44:07 : Written final scores for species 36 to graph file
+2026-11-22 05:44:19 : Written final scores for species 31 to graph file
+2026-11-22 05:44:25 : Written final scores for species 37 to graph file
+2026-11-22 05:44:32 : Written final scores for species 32 to graph file
+2026-11-22 05:44:37 : Written final scores for species 38 to graph file
+2026-11-22 05:44:45 : Written final scores for species 33 to graph file
+2026-11-22 05:44:51 : Written final scores for species 39 to graph file
+2026-11-22 05:44:58 : Written final scores for species 34 to graph file
+2026-11-22 05:45:12 : Written final scores for species 40 to graph file
+2026-11-22 05:45:20 : Written final scores for species 42 to graph file
+2026-11-22 05:45:30 : Written final scores for species 41 to graph file
+2026-11-22 05:45:34 : Written final scores for species 43 to graph file
+2026-11-22 05:45:43 : Written final scores for species 49 to graph file
+2026-11-22 05:45:54 : Written final scores for species 44 to graph file
+2026-11-22 05:45:58 : Written final scores for species 50 to graph file
+2026-11-22 05:46:17 : Written final scores for species 45 to graph file
+2026-11-22 05:46:18 : Written final scores for species 51 to graph file
+2026-11-22 05:46:39 : Written final scores for species 52 to graph file
+2026-11-22 05:46:43 : Written final scores for species 46 to graph file
+2026-11-22 05:47:00 : Written final scores for species 53 to graph file
+2026-11-22 05:47:03 : Written final scores for species 47 to graph file
+2026-11-22 05:47:17 : Written final scores for species 54 to graph file
+2026-11-22 05:47:20 : Written final scores for species 48 to graph file
+2026-11-22 05:47:41 : Written final scores for species 55 to graph file
+
+WARNING: program called by OrthoFinder produced output to stderr
+
+Command: mcl Bofasa_US_RS1000_Results/OrthoFinder_Results/Results_Nov22/WorkingDirectory/OrthoFinder_graph.txt -I 1.2 -o Bofasa_US_RS1000_Results/OrthoFinder_Results/Results_Nov22/WorkingDirectory/clusters_OrthoFinder_I1.2.txt -te 2 -V all
+
+stdout
+------
+b''
+stderr
+------
+b'[mcl] cut <1> instances of overlap\n'
+2026-11-22 06:43:54 : Ran MCL
+
+Writing orthogroups to file
+---------------------------
+OrthoFinder assigned 785452 genes (85.7% of total) to 36266 orthogroups. Fifty percent of all genes were in orthogroups with 57 or more genes (G50 was 57) and were contained in the largest 2818 orthogroups (O50 was 2818). There were 1142 orthogroups with all species present and 281 of these consisted entirely of single-copy genes.
+
+2026-11-22 06:44:35 : Done orthogroups
+
+Results:
+    Bofasa_US_RS1000_Results/OrthoFinder_Results/Results_Nov22/
+
+CITATION:
+ When publishing work that uses OrthoFinder please cite:
+ Emms D.M. & Kelly S. (2019), Genome Biology 20:238
+
+ If you use the species tree in your work then please also cite:
+ Emms D.M. & Kelly S. (2017), MBE 34(12): 3267-3278
+ Emms D.M. & Kelly S. (2018), bioRxiv https://doi.org/10.1101/267914
+2026-11-22 06:44:36,289 - bofasa - INFO - Successfully ran: orthofinder -f Bofasa_US_RS1000_Results/OrthoFinder_Input_Bacterial_Genomes/ -o Bofasa_US_RS1000_Results/OrthoFinder_Results/ -t 20 -og -I 1.2 -S diamond_ultra_sens
+2026-11-22 06:44:36,289 - bofasa - INFO - 
+--------------------
+Step 1b
+--------------------
+Integrating MGE (phage/plasmid) proteins into ortholog groups.
+2026-11-22 06:44:36,289 - bofasa - INFO - No MGE proteins found or were requested to be extracted via the -emg flag in bofasa prep
+2026-11-22 06:44:36,290 - bofasa - INFO - 
+--------------------
+Step 2
+--------------------
+Determine refined domain-resolution ortholog groups.
+Running multiple-sequence alignments using FAMSA.
+2026-11-22 06:45:21,825 - bofasa - INFO - Running multiple-sequence alignments using FAMSA.
+2026-11-22 06:45:27,203 - bofasa - INFO - Prepared 510 heavy jobs and 167208 light jobs for alignment
+Checking OrthoFinder setup...
+✓ OrthoFinder is properly set up
+Creating heavy domain alignments ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:10:38
+2026-11-22 06:56:05,955 - bofasa - INFO - Heavy domain alignments completed: 510 successful, 0 failed
+Creating light domain alignments ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:01:55
+2026-11-22 06:58:05,682 - bofasa - INFO - Light domain alignments completed: 167208 successful, 0 failed
+Running alignment trimming using trimal.
+2026-11-22 06:58:07,088 - bofasa - INFO - Running alignment trimming using trimal.
+2026-11-22 06:58:07,089 - bofasa - INFO - Running 36266 TrimAl commands with 20 processes
+Running TrimAl ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:35
+2026-11-22 06:58:43,585 - bofasa - INFO - TrimAl summary: 36266 successful, 0 failed out of 36266 total commands
+2026-11-22 06:58:48,043 - bofasa - INFO - Running phylogeny constructions using FastTree 2.
+2026-11-22 06:58:48,043 - bofasa - INFO - Running 36266 FastTree commands
+Running FastTree ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:10:12
+2026-11-22 07:09:01,050 - bofasa - INFO - FastTree summary: 36266 successful, 0 failed out of 36266 total commands
+Using phylogenetics to split coarse domain resolution ortholog groups.
+2026-11-22 07:09:01,051 - bofasa - INFO - Using phylogenetics to split coarse domain resolution ortholog groups.
+Planning DOG rootings ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:03
+2026-11-22 07:09:07,866 - bofasa - INFO - Splitting 36266 coarse DOG trees (1399750 rooting jobs) with 20 processes
+Domain OG splits ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 3:30:34
+2026-11-22 10:39:51,188 - bofasa - INFO - Phylogenetic resolution of orthogroups completed successfully
+2026-11-22 10:39:51,274 - bofasa - INFO - 
+--------------------
+Step 3
+--------------------
+Determine protein-resolution ortholog groups.
+2026-11-22 10:40:19,455 - bofasa - INFO - 5012335 unique protein pairs sharing DOGs to compare (3607491 repeated pairs skipped)
+Protein comparisons ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:44
+2026-11-22 10:46:02,903 - bofasa - INFO - Successfully ran: mcl Bofasa_US_RS1000_Results/Protein_Clustering/Protein_Pairs_Based_on_DOGs.txt --abc -I 1.2 -o Bofasa_US_RS1000_Results/Protein_Clustering/Protein_Clusters_Based_on_DOGs.txt -te 20
+Large OG splits ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   0% -:--:--
+Regular OG splits ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:28
+2026-11-22 10:46:36,410 - bofasa - INFO - 
+--------------------
+Step 4
+--------------------
+Assessing neighborhoods for each ortholog group.
+Extracting gene contexts ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:09
+2026-11-22 10:47:02,322 - bofasa - INFO - Ortholog group contexts determined successfully
+2026-11-22 10:47:02,950 - bofasa - INFO - 
+--------------------
+Step 5
+--------------------
+Creating final consolidated report.
+2026-11-22 10:47:20,637 - bofasa - INFO - Final Excel report created successfully
+2026-11-22 10:47:20,639 - bofasa - INFO - 
+--------------------
+Step 6
+--------------------
+Creating final summary visualization of conservation vs. neighborhood syntenic conservation.
+2026-11-22 10:47:21,172 - bofasa - INFO - bofasa analysis completed successfully
+	Command being timed: "bofasa run -i Bofasa_Prep_Prokka/ -us -rs 1000 -o Bofasa_US_RS1000_Results/ -c 20"
+	User time (seconds): 428496.09
+	System time (seconds): 5236.81
+	Percent of CPU this job got: 1594%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:33:22
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3636864
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 9513
+	Minor (reclaiming a frame) page faults: 821394965
+	Voluntary context switches: 36415153
+	Involuntary context switches: 4134643
+	Swaps: 0
+	File system inputs: 8016
+	File system outputs: 457637168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

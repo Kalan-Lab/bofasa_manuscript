@@ -1,0 +1,5 @@
+orthogroup	cat	count
+1. OG020557	metallophore	5
+1. OG020557	other	0
+2. OG027430	metallophore	5
+2. OG027430	other	2

@@ -1,7 +1,7 @@
 import os
 import sys
 
-with open('../Domain_Ortholog_Groups.tsv') as odf:
+with open('Domain_Ortholog_Groups.tsv') as odf:
     for i, line in enumerate(odf):
         line = line.strip('\n')
         ls = line.split('\t')

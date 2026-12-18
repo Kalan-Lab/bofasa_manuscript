@@ -1,8 +1,8 @@
 Method	Category	Value
-bofasa	False Negative	3338
-bofasa	False Positive	777
-bofasa - rs1000	False Negative	3374
-bofasa - rs1000	False Positive	671
+bofasa	False Negative	3286
+bofasa	False Positive	765
+bofasa - rs1000	False Negative	3397
+bofasa - rs1000	False Positive	675
 PIRATE	False Negative	3667
 PIRATE	False Positive	942
 SCARAP	False Negative	722
